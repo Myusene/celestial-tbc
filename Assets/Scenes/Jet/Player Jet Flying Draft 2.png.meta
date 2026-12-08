@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: f4d4dd00db0a19f4ea0bfae468f455f2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3306750237162549072
+    second: Player Jet Flying Draft 2_0
+  - first:
+      213: 6342853264502503961
+    second: Player Jet Flying Draft 2_1
+  - first:
+      213: -5988261542082498671
+    second: Player Jet Flying Draft 2_2
+  - first:
+      213: -1415409393359818650
+    second: Player Jet Flying Draft 2_3
+  - first:
+      213: 1654440357418217542
+    second: Player Jet Flying Draft 2_4
+  - first:
+      213: 4928351897384639002
+    second: Player Jet Flying Draft 2_5
+  - first:
+      213: -8480780945918961184
+    second: Player Jet Flying Draft 2_6
+  - first:
+      213: -6559323152379143035
+    second: Player Jet Flying Draft 2_7
+  - first:
+      213: 8655980818858773936
+    second: Player Jet Flying Draft 2_8
+  - first:
+      213: 8444354906259393148
+    second: Player Jet Flying Draft 2_9
+  - first:
+      213: 5063774825166076566
+    second: Player Jet Flying Draft 2_10
+  - first:
+      213: -6151153532639293973
+    second: Player Jet Flying Draft 2_11
+  - first:
+      213: 4951139775428684542
+    second: Player Jet Flying Draft 2_12
+  - first:
+      213: -1118440335138733162
+    second: Player Jet Flying Draft 2_13
+  - first:
+      213: 2699605322952895999
+    second: Player Jet Flying Draft 2_14
+  - first:
+      213: 5032825885056911354
+    second: Player Jet Flying Draft 2_15
+  - first:
+      213: -7781220231844153667
+    second: Player Jet Flying Draft 2_16
+  - first:
+      213: -3353774037685529544
+    second: Player Jet Flying Draft 2_17
+  - first:
+      213: -6913122157831903880
+    second: Player Jet Flying Draft 2_18
+  - first:
+      213: 2458435192795002161
+    second: Player Jet Flying Draft 2_19
+  - first:
+      213: 4131731303870967072
+    second: Player Jet Flying Draft 2_20
+  - first:
+      213: -4366001747637164258
+    second: Player Jet Flying Draft 2_21
+  - first:
+      213: 3135897145239726858
+    second: Player Jet Flying Draft 2_22
+  - first:
+      213: -3313982787099295574
+    second: Player Jet Flying Draft 2_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 3
+        width: 116
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0dcf0ed201c12d0800000000000000
+      internalID: -3306750237162549072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_1
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 6
+        width: 115
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a391d2077560850800000000000000
+      internalID: 6342853264502503961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_2
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 8
+        width: 115
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f2a0acadb65eca0800000000000000
+      internalID: -5988261542082498671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_3
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 7
+        width: 115
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6607909e7a47b5ce0800000000000000
+      internalID: -1415409393359818650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_4
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 6
+        width: 115
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640bbfd4db0c5f610800000000000000
+      internalID: 1654440357418217542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_5
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 5
+        width: 115
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1adbbb60f5056440800000000000000
+      internalID: 4928351897384639002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_6
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 0
+        width: 115
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9599ca9a63e4a80800000000000000
+      internalID: -8480780945918961184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_7
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 1
+        width: 115
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c127f785a98f4a0800000000000000
+      internalID: -6559323152379143035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_8
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 0
+        width: 115
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd0ca281b8302870800000000000000
+      internalID: 8655980818858773936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_9
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 5
+        width: 115
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a0be01c00603570800000000000000
+      internalID: 8444354906259393148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_10
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 6
+        width: 115
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69af69cdf54264640800000000000000
+      internalID: 5063774825166076566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_11
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 7
+        width: 115
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed4528c376b2aaa0800000000000000
+      internalID: -6151153532639293973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_12
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 8
+        width: 115
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efaebbbb46bf5b440800000000000000
+      internalID: 4951139775428684542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_13
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 6
+        width: 115
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6934691e0708a70f0800000000000000
+      internalID: -1118440335138733162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_14
+      rect:
+        serializedVersion: 2
+        x: 1799
+        y: 6
+        width: 115
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd6c54fcbce67520800000000000000
+      internalID: 2699605322952895999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_15
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 8
+        width: 115
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af745373a7038d540800000000000000
+      internalID: 5032825885056911354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_16
+      rect:
+        serializedVersion: 2
+        x: 2055
+        y: 7
+        width: 115
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6b8d10d6d830490800000000000000
+      internalID: -7781220231844153667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_17
+      rect:
+        serializedVersion: 2
+        x: 2183
+        y: 6
+        width: 115
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83493d228400571d0800000000000000
+      internalID: -3353774037685529544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_18
+      rect:
+        serializedVersion: 2
+        x: 2311
+        y: 5
+        width: 115
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8752c855608af00a0800000000000000
+      internalID: -6913122157831903880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_19
+      rect:
+        serializedVersion: 2
+        x: 2439
+        y: 0
+        width: 115
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1357dd158cd1e1220800000000000000
+      internalID: 2458435192795002161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_20
+      rect:
+        serializedVersion: 2
+        x: 2567
+        y: 1
+        width: 115
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d2792eabbd65930800000000000000
+      internalID: 4131731303870967072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_21
+      rect:
+        serializedVersion: 2
+        x: 2695
+        y: 0
+        width: 115
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e172a57ea88d863c0800000000000000
+      internalID: -4366001747637164258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_22
+      rect:
+        serializedVersion: 2
+        x: 2823
+        y: 1
+        width: 115
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0bec22c6d1f48b20800000000000000
+      internalID: 3135897145239726858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player Jet Flying Draft 2_23
+      rect:
+        serializedVersion: 2
+        x: 2951
+        y: 0
+        width: 115
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa0003f963e5202d0800000000000000
+      internalID: -3313982787099295574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Player Jet Flying Draft 2_0: -3306750237162549072
+      Player Jet Flying Draft 2_1: 6342853264502503961
+      Player Jet Flying Draft 2_10: 5063774825166076566
+      Player Jet Flying Draft 2_11: -6151153532639293973
+      Player Jet Flying Draft 2_12: 4951139775428684542
+      Player Jet Flying Draft 2_13: -1118440335138733162
+      Player Jet Flying Draft 2_14: 2699605322952895999
+      Player Jet Flying Draft 2_15: 5032825885056911354
+      Player Jet Flying Draft 2_16: -7781220231844153667
+      Player Jet Flying Draft 2_17: -3353774037685529544
+      Player Jet Flying Draft 2_18: -6913122157831903880
+      Player Jet Flying Draft 2_19: 2458435192795002161
+      Player Jet Flying Draft 2_2: -5988261542082498671
+      Player Jet Flying Draft 2_20: 4131731303870967072
+      Player Jet Flying Draft 2_21: -4366001747637164258
+      Player Jet Flying Draft 2_22: 3135897145239726858
+      Player Jet Flying Draft 2_23: -3313982787099295574
+      Player Jet Flying Draft 2_3: -1415409393359818650
+      Player Jet Flying Draft 2_4: 1654440357418217542
+      Player Jet Flying Draft 2_5: 4928351897384639002
+      Player Jet Flying Draft 2_6: -8480780945918961184
+      Player Jet Flying Draft 2_7: -6559323152379143035
+      Player Jet Flying Draft 2_8: 8655980818858773936
+      Player Jet Flying Draft 2_9: 8444354906259393148
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

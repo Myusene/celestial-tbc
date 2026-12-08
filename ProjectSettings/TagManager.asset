@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Enemies
+    uniqueID: 3027154633
+    locked: 0
+  - name: Fire
+    uniqueID: 1720382083
+    locked: 0
+  - name: Player
+    uniqueID: 846955727
+    locked: 0
+  - name: New Layer 4
+    uniqueID: 3169168519
+    locked: 0
+  - name: New Layer 5
+    uniqueID: 1222980491
+    locked: 0
+  - name: New Layer 6
+    uniqueID: 4138221889
+    locked: 0
+  - name: New Layer 7
+    uniqueID: 3921020923
+    locked: 0
+  - name: New Layer 8
+    uniqueID: 1202158753
+    locked: 0
+  - name: New Layer 9
+    uniqueID: 1433898881
+    locked: 0
+  - name: New Layer 10
+    uniqueID: 127425583
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  m_MigratedRenderPipelines: []

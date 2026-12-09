@@ -3,7 +3,7 @@ using UnityEngine;
 public class Bulletscript : MonoBehaviour
 {
     public float speed = 14f;
-    
+    public int damage = 40;
 
     
     void Update()
@@ -11,8 +11,17 @@ public class Bulletscript : MonoBehaviour
        transform.Translate(Vector3.up * speed * Time.deltaTime ); 
     }
 
-    void onBecomeInvisible()
+    
+
+   public void OnTriggerEnter2D(Collider2D hitInfo)
     {
-        Destroy(gameObject);
+       Enemy enemy = hitInfo.GetComponent<Enemy>();
+
+       if (enemy != null)
+       {
+           enemy.TakeDamage(damage);
+       }
+
+       Destroy(gameObject);
     }
 }

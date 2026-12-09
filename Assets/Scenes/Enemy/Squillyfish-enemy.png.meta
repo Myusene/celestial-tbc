@@ -1,0 +1,496 @@
+fileFormatVersion: 2
+guid: df46a1ae91a62ae45aea2a712568cfdc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -230114338932183960
+    second: Squillyfish-enemy_0
+  - first:
+      213: 1623401772459842912
+    second: Squillyfish-enemy_1
+  - first:
+      213: -2837362385961286346
+    second: Squillyfish-enemy_2
+  - first:
+      213: 951545150155409564
+    second: Squillyfish-enemy_3
+  - first:
+      213: -7269886630117485475
+    second: Squillyfish-enemy_4
+  - first:
+      213: 3016762544161427736
+    second: Squillyfish-enemy_5
+  - first:
+      213: -883657950520704753
+    second: Squillyfish-enemy_6
+  - first:
+      213: -2992842005540372154
+    second: Squillyfish-enemy_7
+  - first:
+      213: 7264728087197685335
+    second: Squillyfish-enemy_8
+  - first:
+      213: 7066258452460960167
+    second: Squillyfish-enemy_9
+  - first:
+      213: -7848306547971136363
+    second: Squillyfish-enemy_10
+  - first:
+      213: 7622561578298083823
+    second: Squillyfish-enemy_11
+  - first:
+      213: -558806041971829471
+    second: Squillyfish-enemy_12
+  - first:
+      213: -7802608089959015270
+    second: Squillyfish-enemy_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Squillyfish-enemy_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 15
+        width: 39
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c293a5a387eccf0800000000000000
+      internalID: -230114338932183960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Squillyfish-enemy_1
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 15
+        width: 36
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d55379f4b778610800000000000000
+      internalID: 1623401772459842912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Squillyfish-enemy_2
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 13
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63509b561f9af98d0800000000000000
+      internalID: -2837362385961286346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Squillyfish-enemy_3
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 11
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9842c6c541943d00800000000000000
+      internalID: 951545150155409564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Squillyfish-enemy_4
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 9
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d545c7e90ac2c1b90800000000000000
+      internalID: -7269886630117485475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Squillyfish-enemy_5
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 6
+        width: 36
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8111278ec81bdd920800000000000000
+      internalID: 3016762544161427736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Squillyfish-enemy_6
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 3
+        width: 36
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01834c96cd9cb3f0800000000000000
+      internalID: -883657950520704753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Squillyfish-enemy_7
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 4
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64106ee7d0a4776d0800000000000000
+      internalID: -2992842005540372154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Squillyfish-enemy_8
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 6
+        width: 36
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756983384bf71d460800000000000000
+      internalID: 7264728087197685335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Squillyfish-enemy_9
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 6
+        width: 36
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a97906bf94601260800000000000000
+      internalID: 7066258452460960167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Squillyfish-enemy_10
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 8
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 594eec7d6c6351390800000000000000
+      internalID: -7848306547971136363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Squillyfish-enemy_11
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 9
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe98ff09e57c8c960800000000000000
+      internalID: 7622561578298083823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Squillyfish-enemy_12
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 11
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1255de19dd8be38f0800000000000000
+      internalID: -558806041971829471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Squillyfish-enemy_13
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 13
+        width: 36
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c576c384197b390800000000000000
+      internalID: -7802608089959015270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Squillyfish-enemy_0: -230114338932183960
+      Squillyfish-enemy_1: 1623401772459842912
+      Squillyfish-enemy_10: -7848306547971136363
+      Squillyfish-enemy_11: 7622561578298083823
+      Squillyfish-enemy_12: -558806041971829471
+      Squillyfish-enemy_13: -7802608089959015270
+      Squillyfish-enemy_2: -2837362385961286346
+      Squillyfish-enemy_3: 951545150155409564
+      Squillyfish-enemy_4: -7269886630117485475
+      Squillyfish-enemy_5: 3016762544161427736
+      Squillyfish-enemy_6: -883657950520704753
+      Squillyfish-enemy_7: -2992842005540372154
+      Squillyfish-enemy_8: 7264728087197685335
+      Squillyfish-enemy_9: 7066258452460960167
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

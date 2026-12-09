@@ -15,6 +15,7 @@ public class Bulletscript : MonoBehaviour
 
    public void OnTriggerEnter2D(Collider2D hitInfo)
     {
+       debug.Log(hitInfo.name);
        Enemy enemy = hitInfo.GetComponent<Enemy>();
 
        if (enemy != null)

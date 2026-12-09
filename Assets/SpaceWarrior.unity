@@ -602,6 +602,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 5035711753981810710, guid: 1d08cf80f9cffe64f90008bcc080df75, type: 3}
+      propertyPath: deathEffect
+      value: 
+      objectReference: {fileID: 4964808477400888163, guid: 87f4facbe1026914eaaf988095120e2f, type: 3}
     - target: {fileID: 5124073142266607943, guid: 1d08cf80f9cffe64f90008bcc080df75, type: 3}
       propertyPath: m_Name
       value: Enemy

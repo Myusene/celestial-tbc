@@ -15,23 +15,14 @@ public class Bulletscript : MonoBehaviour
 
    public void OnTriggerEnter2D(Collider2D hitInfo)
     {
-       Debug.Log(hitInfo.name);
+        Enemy enemy = hitInfo.GetComponentInParent<Enemy>();
+        if (enemy == null)
+        {
+            return;
+        }
 
-       Enemy enemy = hitInfo.GetComponent<Enemy>();
-
-       if (enemy != null)
-       {
         Debug.Log("Enemy script found, dealing damage: " + damage);
-
-
-         enemy.TakeDamage(damage);
-       }
-
-       else
-       {
-        Debug.Log("No Enemy script found on the hit object.");
-       }
-
-       Destroy(gameObject);
+        enemy.TakeDamage(damage);
+        Destroy(gameObject);
     }
 }

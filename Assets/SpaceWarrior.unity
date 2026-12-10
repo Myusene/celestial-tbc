@@ -129,6 +129,7 @@ GameObject:
   m_Component:
   - component: {fileID: 339189627}
   - component: {fileID: 339189628}
+  - component: {fileID: 339189629}
   m_Layer: 0
   m_Name: BG1
   m_TagString: Untagged
@@ -212,6 +213,52 @@ SpriteRenderer:
   m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!61 &339189629
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 339189626}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.0001, y: 0.0001}
+  m_EdgeRadius: 0
 --- !u!1 &858359891
 GameObject:
   m_ObjectHideFlags: 0
@@ -391,7 +438,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1111347175}
   - component: {fileID: 1111347176}
-  - component: {fileID: 1111347177}
   m_Layer: 0
   m_Name: Scene Number 1_0
   m_TagString: Untagged
@@ -474,28 +520,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!95 &1111347177
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1111347174}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: e34bd983835bcef4ab2576cff3ce8790, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1641627569 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6598268707575468147, guid: 04821e6294f6bb9429af8c386997b741, type: 3}
@@ -515,6 +539,68 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   padding: 0.5
   bounce: 0
+  cam: {fileID: 0}
+  mover: {fileID: 0}
+--- !u!114 &1641627583
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1641627569}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb624f5fde6adb34d9f092bd6eb80d97, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  health: 100
+  deathEffect: {fileID: 4964808477400888163, guid: 87f4facbe1026914eaaf988095120e2f, type: 3}
+--- !u!61 &1641627584
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1641627569}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -0.00000011920929, y: 0.03836745}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1.1645491, y: 1.14}
+    newSize: {x: 0.32, y: 0.31}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1.2412839, y: 1.2167348}
+  m_EdgeRadius: 0
 --- !u!1 &1934509667 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5124073142266607943, guid: 1d08cf80f9cffe64f90008bcc080df75, type: 3}
@@ -548,6 +634,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::screenbound
   padding: 0.5
   bounce: 0
+  cam: {fileID: 0}
+  mover: {fileID: 0}
 --- !u!1001 &2546067146768239452
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -640,6 +728,10 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 6740110280098323424, guid: 04821e6294f6bb9429af8c386997b741, type: 3}
+      propertyPath: firerate
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 7877621352009390802, guid: 04821e6294f6bb9429af8c386997b741, type: 3}
@@ -648,6 +740,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6598268707575468147, guid: 04821e6294f6bb9429af8c386997b741, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1641627576}
+    - targetCorrespondingSourceObject: {fileID: 6598268707575468147, guid: 04821e6294f6bb9429af8c386997b741, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1641627583}
+    - targetCorrespondingSourceObject: {fileID: 6598268707575468147, guid: 04821e6294f6bb9429af8c386997b741, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1641627584}
   m_SourcePrefab: {fileID: 100100000, guid: 04821e6294f6bb9429af8c386997b741, type: 3}
 --- !u!1001 &5744975370725209145
 PrefabInstance:
@@ -657,6 +755,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4560866191541793793, guid: 1d08cf80f9cffe64f90008bcc080df75, type: 3}
+      propertyPath: firerate
+      value: 1.5
+      objectReference: {fileID: 0}
     - target: {fileID: 5035711753981810710, guid: 1d08cf80f9cffe64f90008bcc080df75, type: 3}
       propertyPath: deathEffect
       value: 
@@ -704,6 +806,14 @@ PrefabInstance:
     - target: {fileID: 5352831738576085271, guid: 1d08cf80f9cffe64f90008bcc080df75, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7478939735565851667, guid: 1d08cf80f9cffe64f90008bcc080df75, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.037
+      objectReference: {fileID: 0}
+    - target: {fileID: 7478939735565851667, guid: 1d08cf80f9cffe64f90008bcc080df75, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.389
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

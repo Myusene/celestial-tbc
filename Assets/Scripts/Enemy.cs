@@ -1,7 +1,9 @@
 using UnityEngine;
 
 public class Enemy : MonoBehaviour
+
 {
+    
     public int health = 100;
     public GameObject deathEffect;
 
@@ -17,7 +19,8 @@ public class Enemy : MonoBehaviour
 
     void Die()
     {
-        Instantiate(deathEffect, transform.position, Quaternion.identity);
+        GameObject effect = Instantiate(deathEffect, transform.position, Quaternion.identity);
+        Destroy(effect, 0.5f);
         Destroy(gameObject);
     }
 

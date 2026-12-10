@@ -3,7 +3,7 @@ using UnityEngine;
 public class Bulletscript : MonoBehaviour
 {
     public float speed = 14f;
-    public int damage = 40;
+    public int damage = 100;
 
     
     void Update()
@@ -15,13 +15,14 @@ public class Bulletscript : MonoBehaviour
 
    public void OnTriggerEnter2D(Collider2D hitInfo)
     {
-       Enemy enemy = hitInfo.GetComponent<Enemy>();
+        Enemy enemy = hitInfo.GetComponentInParent<Enemy>();
+        if (enemy == null)
+        {
+            return;
+        }
 
-       if (enemy != null)
-       {
-           enemy.TakeDamage(damage);
-       }
-
-       Destroy(gameObject);
+        Debug.Log("Enemy script found, dealing damage: " + damage);
+        enemy.TakeDamage(damage);
+        Destroy(gameObject);
     }
 }

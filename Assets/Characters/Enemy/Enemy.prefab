@@ -61,6 +61,7 @@ GameObject:
   - component: {fileID: 194772140780271907}
   - component: {fileID: 6454427949269332011}
   - component: {fileID: 5035711753981810710}
+  - component: {fileID: 4861561108144169806}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -253,3 +254,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
   health: 100
   deathEffect: {fileID: 0}
+--- !u!114 &4861561108144169806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5124073142266607943}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78a9920a4a5f7f64aa9a9f79fd4d9d5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pathfollower
+  path: {fileID: 0}
+  speed: 5

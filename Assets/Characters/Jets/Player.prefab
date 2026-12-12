@@ -61,6 +61,7 @@ GameObject:
   - component: {fileID: 2849864827563841821}
   - component: {fileID: 5837690946002478222}
   - component: {fileID: 5075012743118829921}
+  - component: {fileID: 1387392256422328787}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -301,6 +302,20 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1387392256422328787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6598268707575468147}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb624f5fde6adb34d9f092bd6eb80d97, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  health: 100
+  deathEffect: {fileID: 4964808477400888163, guid: 87f4facbe1026914eaaf988095120e2f, type: 3}
 --- !u!1 &7877621352009390802
 GameObject:
   m_ObjectHideFlags: 0

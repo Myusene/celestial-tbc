@@ -3,7 +3,7 @@ using UnityEngine;
 public class Enemybulletscript : MonoBehaviour
 {
     public float speed = 14f;
-    public int damage = 100;
+    public int damage = 20;
 
     
     void Update()

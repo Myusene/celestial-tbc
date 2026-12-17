@@ -28,7 +28,7 @@ public class Pathfollower : MonoBehaviour
 
          if (index >= path.childCount)
          {
-            index = 0;
+            index = 2;
          }
         
     }

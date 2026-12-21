@@ -253,7 +253,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6b7e2c2dae1ce9e42a576ebd08f272fd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
-  health: 1000
+  health: 500
   deathEffect: {fileID: 4964808477400888163, guid: 87f4facbe1026914eaaf988095120e2f, type: 3}
 --- !u!114 &3712362161727034538
 MonoBehaviour:

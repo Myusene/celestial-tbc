@@ -119,6 +119,89 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &118444868
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 118444870}
+  - component: {fileID: 118444869}
+  m_Layer: 0
+  m_Name: BuffManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &118444869
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 118444868}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60642b44ddc1738478ffcba14770f87b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WaveManager
+  WaveBuffsUI: {fileID: 1375545306}
+  WaveBuffsCardPrefab: {fileID: 2238296210786168005, guid: 9322af7da983d9a428b0b6cebc5b9b1b, type: 3}
+  wavePositionOne: {fileID: 1072984216}
+  wavePositionTwo: {fileID: 529678805}
+  wavePositionThree: {fileID: 325771046}
+  deck:
+  - {fileID: 11400000, guid: d85b6d23ba1b46a4590f5247de37ff8a, type: 2}
+  - {fileID: 11400000, guid: 781b980332da2124d97c9f411a00fcd2, type: 2}
+--- !u!4 &118444870
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 118444868}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.48626, y: 10.40311, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &325771045
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 325771046}
+  m_Layer: 0
+  m_Name: CardPositionThree
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &325771046
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 325771045}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 5.44, y: 11.3, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1375545307}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &516977644
 GameObject:
   m_ObjectHideFlags: 0
@@ -256,6 +339,37 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 516977644}
   m_CullTransparentMesh: 1
+--- !u!1 &529678804
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 529678805}
+  m_Layer: 0
+  m_Name: CardPositionTwo
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &529678805
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 529678804}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 1.26, y: 11.36, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1375545307}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &583026973
 GameObject:
   m_ObjectHideFlags: 0
@@ -1018,6 +1132,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1072984215
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1072984216}
+  m_Layer: 0
+  m_Name: CardPositionOne
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1072984216
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1072984215}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -2.8, y: 11.3, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1375545307}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1159162268
 GameObject:
   m_ObjectHideFlags: 0
@@ -1528,6 +1673,40 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1329328899}
   m_CullTransparentMesh: 1
+--- !u!1 &1375545306
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1375545307}
+  m_Layer: 0
+  m_Name: CardSelectionUI
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1375545307
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1375545306}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1072984216}
+  - {fileID: 529678805}
+  - {fileID: 325771046}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1394964955
 GameObject:
   m_ObjectHideFlags: 0
@@ -1868,14 +2047,26 @@ MonoBehaviour:
     - {fileID: 3962452751859137860, guid: 52db472fbaf48584697d3ee8613c07af, type: 3}
     count: 1
     rate: 1
-  - name: 
-    enemies: []
-    count: 0
-    rate: 0
-  - name: 
-    enemies: []
-    count: 0
-    rate: 0
+  - name: Alien Wave 4
+    enemies:
+    - {fileID: 3329210348747810867, guid: dec9834095c10d244a143d1695063c6a, type: 3}
+    - {fileID: 399788417849723225, guid: a8da1d7c6efb60e42937724dd52492bb, type: 3}
+    - {fileID: 1328686697549421072, guid: 852236e4cfb84264c965e5091fb0cb10, type: 3}
+    - {fileID: 5356752361734871609, guid: bc29d803292e7ae428471e8875d4afec, type: 3}
+    - {fileID: 2688572512588321273, guid: 55a0da612ae04304eaf2ebe4da119a70, type: 3}
+    count: 1
+    rate: 1
+  - name: Boss
+    enemies:
+    - {fileID: 5356752361734871609, guid: bc29d803292e7ae428471e8875d4afec, type: 3}
+    - {fileID: 2688572512588321273, guid: 55a0da612ae04304eaf2ebe4da119a70, type: 3}
+    - {fileID: 3329210348747810867, guid: dec9834095c10d244a143d1695063c6a, type: 3}
+    - {fileID: 399788417849723225, guid: a8da1d7c6efb60e42937724dd52492bb, type: 3}
+    - {fileID: 1328686697549421072, guid: 852236e4cfb84264c965e5091fb0cb10, type: 3}
+    - {fileID: 5352831738576085271, guid: 1d08cf80f9cffe64f90008bcc080df75, type: 3}
+    - {fileID: 3962452751859137860, guid: 52db472fbaf48584697d3ee8613c07af, type: 3}
+    count: 1
+    rate: 0.5
   - name: 
     enemies: []
     count: 0
@@ -2794,3 +2985,5 @@ SceneRoots:
   - {fileID: 1805353804}
   - {fileID: 1159162270}
   - {fileID: 1456763020}
+  - {fileID: 118444870}
+  - {fileID: 1375545307}

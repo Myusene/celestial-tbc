@@ -1,0 +1,68 @@
+using UnityEngine;
+using System.Collections.Generic;
+
+public class WaveBuffsManager : MonoBehaviour
+{
+   [SerializeField] GameObject WaveBuffsUI;
+   [SerializeField] GameObject WaveBuffsCardPrefab;
+
+   [SerializeField] Transform wavePositionOne;
+   [SerializeField] Transform wavePositionTwo;
+   [SerializeField] Transform wavePositionThree;
+
+   [SerializeField] List<WaveBuffs> deck;
+
+   GameObject cardOne, cardTwo, cardThree;
+
+   List<WaveBuffs> AlreadySelectedBuffs = new List<WaveBuffs>();
+
+   void Start()
+   {
+      RandomizeDeck();
+   }
+
+   void RandomizeDeck()
+    {
+        if(cardOne != null) Destroy(cardOne);
+        if(cardTwo != null) Destroy(cardTwo);
+        if(cardThree != null) Destroy(cardThree);
+
+        List<WaveBuffs> RandomizedBuffs = new List<WaveBuffs>();
+        List<WaveBuffs> availableBuffs = new List<WaveBuffs>(deck);
+        availableBuffs.RemoveAll(card => 
+            card.IsUnique &&  AlreadySelectedBuffs.Contains(card)
+            // || card.UnlockLevel > GameManager.Instance.WaveNumber
+
+        
+        );
+
+        if (availableBuffs.Count < 3)
+        {
+            Debug.Log("Not enough unique buffs available to select 3 cards.");
+            return;
+        }
+
+        while (RandomizedBuffs.Count < 3)
+        {
+            WaveBuffs randomBuff = availableBuffs[Random.Range(0, availableBuffs.Count)];
+            if (!AlreadySelectedBuffs.Contains(randomBuff))
+            {
+                RandomizedBuffs.Add(randomBuff);
+            }
+        }
+
+         cardOne = InstantiateCard(RandomizedBuffs [0], wavePositionOne);
+         cardTwo = InstantiateCard(RandomizedBuffs [1], wavePositionTwo);
+         cardThree = InstantiateCard(RandomizedBuffs [2], wavePositionThree);
+
+    } 
+
+    GameObject InstantiateCard (WaveBuffs buff, Transform position)
+    {
+        GameObject BuffsGo = Instantiate(WaveBuffsCardPrefab, position.position, Quaternion.identity, position);
+        Buffs BuffCard = BuffsGo.GetComponent<Buffs>();
+        BuffCard.Setup(buff);
+        return BuffsGo;
+
+    }
+}

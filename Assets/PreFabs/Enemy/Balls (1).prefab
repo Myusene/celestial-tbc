@@ -215,7 +215,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3e7329a3832787047bf9d9170c77b1ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemybulletscript
-  speed: 2
+  speed: 5
   damage: 10
 --- !u!1 &3502147935772684755
 GameObject:
@@ -397,7 +397,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3e7329a3832787047bf9d9170c77b1ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemybulletscript
-  speed: 2
+  speed: 5
   damage: 10
 --- !u!1 &4164529752532114246
 GameObject:
@@ -579,7 +579,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3e7329a3832787047bf9d9170c77b1ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemybulletscript
-  speed: 2
+  speed: 5
   damage: 10
 --- !u!1 &6210076995502597263
 GameObject:
@@ -761,5 +761,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3e7329a3832787047bf9d9170c77b1ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemybulletscript
-  speed: 2
+  speed: 5
   damage: 10

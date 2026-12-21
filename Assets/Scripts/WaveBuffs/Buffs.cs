@@ -1,6 +1,7 @@
 using UnityEngine;
 using TMPro;
 
+
 public class Buffs : MonoBehaviour
 {
     [SerializeField] SpriteRenderer buffRenderer;
@@ -13,5 +14,12 @@ public class Buffs : MonoBehaviour
         buffInfo = buff;
         buffRenderer.sprite = buff.cardImage;
         bufftextRenderer.text = buff.cardText;
+    }
+
+    void OnMouseDown()
+    {
+        Debug.Log("You clicked a Buff");
+        WaveBuffsManager.Instance.SelectBuff(buffInfo);
+
     }
 }

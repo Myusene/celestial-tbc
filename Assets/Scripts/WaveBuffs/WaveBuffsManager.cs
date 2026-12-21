@@ -16,6 +16,13 @@ public class WaveBuffsManager : MonoBehaviour
 
    List<WaveBuffs> AlreadySelectedBuffs = new List<WaveBuffs>();
 
+   public static WaveBuffsManager Instance;
+
+   void Awake()
+    {
+        Instance = this;
+    }
+
    void Start()
    {
       RandomizeDeck();
@@ -31,7 +38,7 @@ public class WaveBuffsManager : MonoBehaviour
         List<WaveBuffs> availableBuffs = new List<WaveBuffs>(deck);
         availableBuffs.RemoveAll(card => 
             card.IsUnique &&  AlreadySelectedBuffs.Contains(card)
-            // || card.UnlockLevel > GameManager.Instance.WaveNumber
+            || card.UnlockWave > GameManager.Instance.GetWaveNumber()
 
         
         );
@@ -45,7 +52,7 @@ public class WaveBuffsManager : MonoBehaviour
         while (RandomizedBuffs.Count < 3)
         {
             WaveBuffs randomBuff = availableBuffs[Random.Range(0, availableBuffs.Count)];
-            if (!AlreadySelectedBuffs.Contains(randomBuff))
+            if (!RandomizedBuffs.Contains(randomBuff))
             {
                 RandomizedBuffs.Add(randomBuff);
             }
@@ -64,5 +71,25 @@ public class WaveBuffsManager : MonoBehaviour
         BuffCard.Setup(buff);
         return BuffsGo;
 
+    }
+
+    public void SelectBuff(WaveBuffs selectedBuff)
+    {
+        if (AlreadySelectedBuffs.Contains(selectedBuff))
+        {
+            AlreadySelectedBuffs.Add(selectedBuff);
+        }
+
+        GameManager.Instance.ChangeState(GameManager.GameState.Playing);
+    }
+
+    public void ShowBuffSelection()
+    {
+         WaveBuffsUI.SetActive(true);
+    }
+
+    public void HideBuffSelection()
+    {
+        WaveBuffsUI.SetActive(false);
     }
 }

@@ -1,4 +1,5 @@
 using UnityEngine;
+using TMPro;
 
 [CreateAssetMenu(fileName = "WaveBuffs", menuName = "Scriptable Objects/WaveBuffs")]
 public class WaveBuffs : ScriptableObject
@@ -12,7 +13,7 @@ public class WaveBuffs : ScriptableObject
 
     public bool IsUnique;
 
-    public int UnlockLevel;
+    public int UnlockWave;
 
   
 

@@ -46,7 +46,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   BulletPrefab: {fileID: 5447174812467928578, guid: 9f68d449918869c4bb948ce93c3ccdb5, type: 3}
   Firepoint: {fileID: 6195066955391923929}
-  firerate: 1
+  firerate: 0.3
 --- !u!1 &6598268707575468147
 GameObject:
   m_ObjectHideFlags: 0
@@ -61,7 +61,8 @@ GameObject:
   - component: {fileID: 2849864827563841821}
   - component: {fileID: 5837690946002478222}
   - component: {fileID: 5075012743118829921}
-  - component: {fileID: 1387392256422328787}
+  - component: {fileID: 6159869574995448778}
+  - component: {fileID: 2922653130976970090}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -302,22 +303,6 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!114 &2922653130976970090
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6598268707575468147}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bb624f5fde6adb34d9f092bd6eb80d97, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  maxHealth: 100
-  currentHealth: 0
-  healthBar: {fileID: 0}
-  deathEffect: {fileID: 4964808477400888163, guid: 87f4facbe1026914eaaf988095120e2f, type: 3}
 --- !u!61 &6159869574995448778
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -364,6 +349,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.2412839, y: 1.2167348}
   m_EdgeRadius: 0
+--- !u!114 &2922653130976970090
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6598268707575468147}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb624f5fde6adb34d9f092bd6eb80d97, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  maxHealth: 100
+  currentHealth: 0
+  healthBar: {fileID: 0}
+  deathEffect: {fileID: 4964808477400888163, guid: 87f4facbe1026914eaaf988095120e2f, type: 3}
 --- !u!1 &7877621352009390802
 GameObject:
   m_ObjectHideFlags: 0

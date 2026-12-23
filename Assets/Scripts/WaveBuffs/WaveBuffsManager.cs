@@ -92,4 +92,14 @@ public class WaveBuffsManager : MonoBehaviour
     {
         WaveBuffsUI.SetActive(false);
     }
+
+    void OnEnable()
+    {
+        WaveSpawner.OnWaveCompleted += ShowBuffSelection;
+    }
+
+    void OnDisable()
+    {
+        WaveSpawner.OnWaveCompleted -= ShowBuffSelection;
+    }
 }

@@ -23,6 +23,7 @@ public SpawnState state = SpawnState.COUNTING;
 
 private float searchCountdown = 1f;
 
+public static event System.Action OnWaveCompleted;
 
 
 void Start()
@@ -92,7 +93,12 @@ void WaveCompleted()
     {
         nextWave++;
     }
+    OnWaveCompleted?.Invoke();
 }
+
+
+
+
 
 IEnumerator SpawnWave(Wave _wave)
 {

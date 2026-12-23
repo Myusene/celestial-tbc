@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: BulletSpeedIncrease
   m_EditorClassIdentifier: Assembly-CSharp::WaveBuffs
   cardImage: {fileID: 0}
-  cardText: +5 Bullet Speed Increase
+  cardText: x2 Bullet Speed Increase
   effectType: 3
-  effectValue: 5
+  effectValue: 100
   IsUnique: 0
   UnlockWave: 5

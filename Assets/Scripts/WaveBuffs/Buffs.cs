@@ -34,19 +34,6 @@ public class Buffs : MonoBehaviour
         return cardBounds.Contains(worldPoint);
     }
 
-    private void OnMouseDown()
-    {
-        if (Mouse.current == null)
-        {
-            return;
-        }
-
-        Vector3 worldPoint = Camera.main.ScreenToWorldPoint(Mouse.current.position.ReadValue());
-
-        if (IsClicked(worldPoint))
-        {
-            WaveBuffsManager.Instance.SelectBuff(buffInfo);
-        }
-    }
+   
 
 }

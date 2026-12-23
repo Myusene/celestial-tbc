@@ -21,10 +21,10 @@ public class GameManager : MonoBehaviour
     public void ChangeState (GameState newState)
     {
         currentGameState = newState;
-        HandleStateChanged();
+        //HandleStateChanged();
     }
 
-    private void HandleStateChanged()
+  /*  private void HandleStateChanged()
     {
         switch (currentGameState)
         {
@@ -35,7 +35,7 @@ public class GameManager : MonoBehaviour
                 WaveBuffsManager.Instance.ShowBuffSelection();
                 break;
         }
-    }
+    } */ 
 
     public enum GameState
     {

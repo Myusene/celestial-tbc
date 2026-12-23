@@ -19,7 +19,7 @@ public class WaveBuffsManager : MonoBehaviour
 
    bool isChoosing;
    void OnEnable(){WaveSpawner.OnWaveCompleted += ShowBuffs;}
-   void onDisable(){WaveSpawner.OnWaveCompleted -= ShowBuffs;}
+   void OnDisable(){WaveSpawner.OnWaveCompleted -= ShowBuffs;}
 
    void Start ()
     {
@@ -37,7 +37,7 @@ public class WaveBuffsManager : MonoBehaviour
 
         foreach (GameObject card in cards)
         {
-            if (card = null) continue;
+            if (card == null) continue;
 
             Buffs buffCard = card.GetComponent<Buffs>();
             if (buffCard.IsClicked(worldPosition))
@@ -53,7 +53,7 @@ public class WaveBuffsManager : MonoBehaviour
 
     void ShowBuffs()
     {
-        if (!RandomizeDeck());
+        if (!RandomizeDeck()) return;
         WaveBuffsUI.SetActive(true);
         Time.timeScale = 0f;
         isChoosing = true;
@@ -76,7 +76,7 @@ public class WaveBuffsManager : MonoBehaviour
         if(cardTwo != null) Destroy(cardTwo);
         if(cardThree != null) Destroy(cardThree);
 
-        WaveBuffsUI.SetActivate(false);
+        WaveBuffsUI.SetActive(false);
         Time.timeScale = 1f;
         isChoosing = false;
     }
@@ -106,7 +106,7 @@ public class WaveBuffsManager : MonoBehaviour
         if (availableBuffs.Count < 3)
         {
             Debug.Log("Not enough unique buffs available to select 3 cards.");
-            return;
+            return false;
         }
 
         while (RandomizedBuffs.Count < 3)

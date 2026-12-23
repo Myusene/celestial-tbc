@@ -15,6 +15,7 @@ public class Wave
 }
 public Wave[] waves;
 private int nextWave = 0;
+public static event System.Action OnWaveCompleted;
 
 public float timeBetweenWaves = 5f;
 public float waveCountdown;
@@ -23,7 +24,7 @@ public SpawnState state = SpawnState.COUNTING;
 
 private float searchCountdown = 1f;
 
-public static event System.Action OnWaveCompleted;
+
 
 
 void Start()

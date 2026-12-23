@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections.Generic;
+using UnityEngine.InputSystem;
 
 public class WaveBuffsManager : MonoBehaviour
 {
@@ -16,19 +17,78 @@ public class WaveBuffsManager : MonoBehaviour
 
    List<WaveBuffs> AlreadySelectedBuffs = new List<WaveBuffs>();
 
-   public static WaveBuffsManager Instance;
+   bool isChoosing;
+   void OnEnable(){WaveSpawner.OnWaveCompleted += ShowBuffs;}
+   void onDisable(){WaveSpawner.OnWaveCompleted -= ShowBuffs;}
 
-   void Awake()
+   void Start ()
     {
-        Instance = this;
+        WaveBuffsUI.SetActive(false);
     }
 
-   void Start()
-   {
-      RandomizeDeck();
-   }
+    void Update()
+    {
+        if (!isChoosing) return;
+        if (Mouse.current == null || !Mouse.current.leftButton.wasPressedThisFrame) return;
+        Vector2 screenPosition = Mouse.current.position.ReadValue();
+        Vector3 worldPosition = Camera.main.ScreenToWorldPoint(screenPosition);
 
-   void RandomizeDeck()
+        GameObject[] cards = {cardOne, cardTwo, cardThree};
+
+        foreach (GameObject card in cards)
+        {
+            if (card = null) continue;
+
+            Buffs buffCard = card.GetComponent<Buffs>();
+            if (buffCard.IsClicked(worldPosition))
+            {
+                SelectBuff(buffCard.BuffInfo);
+                return;
+            
+            }
+
+
+        }
+    }
+
+    void ShowBuffs()
+    {
+        if (!RandomizeDeck());
+        WaveBuffsUI.SetActive(true);
+        Time.timeScale = 0f;
+        isChoosing = true;
+
+    }
+
+    void SelectBuff (WaveBuffs buff)
+    {
+        AlreadySelectedBuffs.Add(buff);
+        if  (PlayerStats.Instance != null)
+        {
+            PlayerStats.Instance.ApplyBuff(buff);
+        }
+        HideBuffs();
+    }
+
+    void HideBuffs()
+    {
+        if(cardOne != null) Destroy(cardOne);
+        if(cardTwo != null) Destroy(cardTwo);
+        if(cardThree != null) Destroy(cardThree);
+
+        WaveBuffsUI.SetActivate(false);
+        Time.timeScale = 1f;
+        isChoosing = false;
+    }
+
+
+   
+   
+   public static WaveBuffsManager Instance;
+
+  
+
+   bool RandomizeDeck()
     {
         if(cardOne != null) Destroy(cardOne);
         if(cardTwo != null) Destroy(cardTwo);
@@ -51,16 +111,17 @@ public class WaveBuffsManager : MonoBehaviour
 
         while (RandomizedBuffs.Count < 3)
         {
-            WaveBuffs randomBuff = availableBuffs[Random.Range(0, availableBuffs.Count)];
-            if (!RandomizedBuffs.Contains(randomBuff))
-            {
-                RandomizedBuffs.Add(randomBuff);
-            }
+            int index = Random.Range (0, availableBuffs.Count);
+            RandomizedBuffs.Add(availableBuffs[index]);
+            availableBuffs.RemoveAt(index);
+
         }
 
          cardOne = InstantiateCard(RandomizedBuffs [0], wavePositionOne);
          cardTwo = InstantiateCard(RandomizedBuffs [1], wavePositionTwo);
          cardThree = InstantiateCard(RandomizedBuffs [2], wavePositionThree);
+
+         return true;
 
     } 
 
@@ -73,33 +134,4 @@ public class WaveBuffsManager : MonoBehaviour
 
     }
 
-    public void SelectBuff(WaveBuffs selectedBuff)
-    {
-        if (AlreadySelectedBuffs.Contains(selectedBuff))
-        {
-            AlreadySelectedBuffs.Add(selectedBuff);
-        }
-
-        GameManager.Instance.ChangeState(GameManager.GameState.Playing);
-    }
-
-    public void ShowBuffSelection()
-    {
-         WaveBuffsUI.SetActive(true);
-    }
-
-    public void HideBuffSelection()
-    {
-        WaveBuffsUI.SetActive(false);
-    }
-
-    void OnEnable()
-    {
-        WaveSpawner.OnWaveCompleted += ShowBuffSelection;
-    }
-
-    void OnDisable()
-    {
-        WaveSpawner.OnWaveCompleted -= ShowBuffSelection;
-    }
 }

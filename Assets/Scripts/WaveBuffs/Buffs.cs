@@ -1,5 +1,8 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 using TMPro;
+
+
 
 
 public class Buffs : MonoBehaviour
@@ -8,6 +11,7 @@ public class Buffs : MonoBehaviour
     [SerializeField] TextMeshPro bufftextRenderer;
 
     private WaveBuffs buffInfo;
+    public WaveBuffs BuffInfo => buffInfo;
 
     public void Setup(WaveBuffs buff)
     {
@@ -16,10 +20,33 @@ public class Buffs : MonoBehaviour
         bufftextRenderer.text = buff.cardText;
     }
 
-    void OnMouseDown()
+    public bool IsClicked (Vector3 worldPoint)
     {
-        Debug.Log("You clicked a Buff");
-        WaveBuffsManager.Instance.SelectBuff(buffInfo);
+        Bounds cardBounds = new Bounds (transform.position, Vector3.zero);
 
+        foreach (SpriteRenderer sprite in GetComponentsInChildren<SpriteRenderer>())
+        {
+            cardBounds.Encapsulate(sprite.bounds);
+
+        }
+
+        worldPoint.z = cardBounds.center.z;
+        return cardBounds.Contains(worldPoint);
     }
+
+    private void OnMouseDown()
+    {
+        if (Mouse.current == null)
+        {
+            return;
+        }
+
+        Vector3 worldPoint = Camera.main.ScreenToWorldPoint(Mouse.current.position.ReadValue());
+
+        if (IsClicked(worldPoint))
+        {
+            WaveBuffsManager.Instance.SelectBuff(buffInfo);
+        }
+    }
+
 }

@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.UI;
 public class Playerhealth : MonoBehaviour
@@ -32,6 +33,15 @@ public class Playerhealth : MonoBehaviour
         Destroy(effect, 0.5f);
         Destroy(gameObject);
     }
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    
+    public void IncreaseMaxHealth (int amount)
+    {
+
+        Debug.Log("Increased Max Health is Called, Current Health Was " +currentHealth);
+        maxHealth += amount;
+        currentHealth += amount;
+        healthBar.SetMaxHealth(maxHealth);
+        healthBar.SetHealth(currentHealth);
+    }
    
 }

@@ -5,7 +5,11 @@ public class Enemybulletscript : MonoBehaviour
     public float speed = 14f;
     public int damage = 20;
 
-    
+    void Start()
+{
+    Destroy(gameObject, 5f);
+}
+
     void Update()
     {
        transform.Translate(Vector3.down * speed * Time.deltaTime ); 

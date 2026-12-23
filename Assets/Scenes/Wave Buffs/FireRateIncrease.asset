@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: FireRateIncrease
   m_EditorClassIdentifier: Assembly-CSharp::WaveBuffs
   cardImage: {fileID: 0}
-  cardText: 10% Increase Fire Rate
+  cardText: ' x2 Fire Rate'
   effectType: 2
-  effectValue: 10
+  effectValue: 100
   IsUnique: 0
-  UnlockLevel: 0
+  UnlockWave: 0
